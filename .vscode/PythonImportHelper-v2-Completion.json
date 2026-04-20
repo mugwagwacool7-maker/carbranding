@@ -1,0 +1,20 @@
+[
+    {
+        "label": "Car",
+        "kind": 6,
+        "importPath": "My car project (1)",
+        "description": "My car project (1)",
+        "peekOfCode": "class Car:\n    def __init__(self, brand, color):\n        self.brand = brand\n        self.color = color\n    def drive(self):\n        print(self.brand, \"is driving\")\nmy_car = Car(\"Toyota\", \"Matte Black\")\nmy_car.drive()",
+        "detail": "My car project (1)",
+        "documentation": {}
+    },
+    {
+        "label": "my_car",
+        "kind": 5,
+        "importPath": "My car project (1)",
+        "description": "My car project (1)",
+        "peekOfCode": "my_car = Car(\"Toyota\", \"Matte Black\")\nmy_car.drive()",
+        "detail": "My car project (1)",
+        "documentation": {}
+    }
+]
